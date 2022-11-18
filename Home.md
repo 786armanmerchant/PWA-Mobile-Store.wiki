@@ -1,4 +1,4 @@
-### Welcome to the PWA-Mobile-Store wiki!
+#  Welcome to the PWA-Mobile-Store wiki!
 ![PWA](https://celestialsys.com/blog/wp-content/uploads/2020/09/Features-768x528.png)
 
 Progressive Web Apps support great features like:
