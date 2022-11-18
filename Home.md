@@ -15,7 +15,7 @@ Progressive Web Apps support great features like:
 
 6. **Safe** – Served via TLS to prevent snooping and to ensure that content has not been tampered with.
 
-7. **Installable **– Allow users to “keep” apps they find most useful on their home screen without the hassle of an app store download.
+7. **Installable** – Allow users to “keep” apps they find most useful on their home screen without the hassle of an app store download.
 
 8. **Linkable** – Easily share via URL and do not require complex installation.
 
