@@ -1,0 +1,3 @@
+* You should make your web App into a PWA because it will reduce the time it takes for your app to load and give your users a better experience.
+* Having it load over HTTPS is a good security practice and adding icons (using a web app manifest) is something you would do anyway.
+* Having a cache-first service worker strategy will allow your app to work offline (if the user has already loaded data), alleviating one of the biggest issues with web applications.
